@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select Sinilink Device",
+        "description": "Select the Sinilink amplifier to add to Home Assistant.\n\nFound {count} device(s).",
+        "data": {
+          "device": "Device"
+        }
+      }
+    },
+    "error": {
+      "no_device_selected": "Please select a device",
+      "no_devices_found": "No Sinilink devices found. Make sure the amplifier is turned on and in Bluetooth mode."
+    },
+    "abort": {
+      "no_devices_found": "No Sinilink devices found. Make sure the amplifier is turned on and in Bluetooth mode.",
+      "already_configured": "This device is already configured."
+    }
+  }
+}

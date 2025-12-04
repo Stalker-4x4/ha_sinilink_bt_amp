@@ -1,0 +1,17 @@
+{
+  "domain": "sinilink_amp",
+  "name": "Sinilink Amplifier",
+  "version": "1.0.0",
+  "documentation": "https://github.com/your-repo/sinilink_amp",
+  "requirements": ["bleak>=0.22.0", "bleak-retry-connector>=3.0.0"],
+  "dependencies": ["bluetooth"],
+  "codeowners": ["@your_github"],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "bluetooth": [
+    {
+      "local_name": "Sinilink-APP"
+    }
+  ],
+  "loggers": ["sinilink_amp"]
+}

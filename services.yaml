@@ -1,0 +1,32 @@
+set_custom_eq:
+  name: Set Custom EQ
+  description: Set custom equalizer settings
+  fields:
+    entity_id:
+      name: Entity
+      description: Name of the Sinilink amplifier entity
+      required: true
+      selector:
+        entity:
+          domain: media_player
+          integration: sinilink_amp
+    bass:
+      name: Bass
+      description: Bass level (-10 to +10)
+      required: false
+      default: 0
+      selector:
+        number:
+          min: -10
+          max: 10
+          step: 1
+    treble:
+      name: Treble
+      description: Treble level (-10 to +10)
+      required: false
+      default: 0
+      selector:
+        number:
+          min: -10
+          max: 10
+          step: 1
